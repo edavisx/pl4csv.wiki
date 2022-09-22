@@ -1,0 +1,3 @@
+Welcome to the pl4csv wiki!
+
+Los archivos .PL4 han sido usado por EMTP (ElectroMagnetic Transients Program) desde los años 90. A lo largo del tiempo han cambiado de estructura, y por lo visto no hay mucha documentación pública al respecto. Existe la aplicación PlotXY desarrollada por personal de la Universidad de PISA, y cuya documentación recomiendo revisar. Para esta primera versión he probado con muy pocos archivos de ATP (.pl4), por lo que agradecería a quienes consideren de utilidad avanzar en esta aplicación, y cuenten con ATP y archivos generados por este, por favor hacermelos llegar (enriquedavis@gmail.com). 
